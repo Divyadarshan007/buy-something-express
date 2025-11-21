@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop – Fynode – Electronis Store eCommerce Theme</title>
+    <link rel="icon" href="/assets/images/cropped-fynode-thumbnail-32x32.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+
+    <style>
+        .button {
+            padding: 0px 6px;
+            font-size: 23px;
+        }
+    </style>
+</head>
+
+<body>
+    <%- include('./partials/header') %>
+
+        <section class="pb-4">
+            <div class="container">
+
+                <div class=" d-flex justify-content-center flex-column align-items-center d-none" id="cartImage">
+                    <div class="cart-image text-center pt-4">
+                        <img src="/assets/images/delete.png" alt="" class="">
+                    </div>
+                    <div class="py-3 border w-50 ">
+                        <h3 class="fs-5 m-0 text-center">Your cart is currently empty.</h3>
+                    </div>
+                    <div class="pt-3">
+                        <button class="py-2 px-4 border-0 rounded-10 bg-dark text-light"
+                            onclick="window.location='/'">Return to shop</button>
+                    </div>
+                </div>
+                <div class="offer-update d-none">
+                    <p id="deliveryOffer" class="fs-7  m-0 text-dark fw-bold "></p>
+                </div>
+                <div class="row gy-4 " id="Productlabel">
+                    <div class="col-xl-9 col-lg-8 col-12">
+                        <div class="row d-md-flex d-none py-3">
+                            <div class="col-sm-6 col-3">
+                                <div class="">
+                                    Product
+                                </div>
+                            </div>
+                            <div class="col-sm-2 col-3">
+                                <div class="text-center">
+                                    Price
+                                </div>
+                            </div>
+                            <div class="col-sm-2 col-3">
+                                <div class="text-center">
+                                    Quantity
+                                </div>
+                            </div>
+                            <div class="col-sm-2 col-3">
+                                <div class="text-center">
+                                    Subtotal
+                                </div>
+                            </div>
+                        </div>
+                        <div class=" border-top py-3" id="show-cart"></div>
+
+                        <div class="text-end floating-btn">
+                            <button onclick="removeAll()">Clear all</button>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-12">
+                        <div class="checkOut border p-3 border-radius-10" id="check-out">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/@mojs/core"></script>
+        <script src="/assets/js/cart.js"></script>
+</body>
+
+</html>
